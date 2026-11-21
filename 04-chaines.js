@@ -10,6 +10,11 @@
  */
 export const inverserChaine = (chaine) => {
   // à compléter
+  let inverse = ""
+  for (let i=(chaine.length - 1); i >= 0; i--){
+    inverse += chaine[i]
+  }
+  return inverse
 }
 
 /**
@@ -20,6 +25,8 @@ export const inverserChaine = (chaine) => {
  */
 export const estPalindrome = (chaine) => {
   // à compléter
+  if (inverserChaine(chaine) === chaine) return true
+  else return false
 }
 
 /**
@@ -30,6 +37,14 @@ export const estPalindrome = (chaine) => {
  */
 export const compterVoyelles = (chaine) => {
   // à compléter
+  const voy = ["a", "e", "i", "o", "u", "y"]
+  let compteur = 0
+  for (let i=0; i < chaine.length; i++){
+    if (voy.includes(chaine[i])) {
+      compteur++
+    }
+  }
+  return compteur
 }
 
 /**

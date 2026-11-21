@@ -6,17 +6,35 @@ import { inverserChaine, estPalindrome, compterVoyelles, capitaliser, tronquer, 
 
 // Cas à couvrir : chaîne normale, chaîne vide.
 describe("inverserChaine", () => {
-  it.todo("à compléter")
+  it("retourne 'ruojnob' pour chaine='bonjour'", () => {
+    expect(inverserChaine("bonjour")).toBe("ruojnob")
+  })
+  it("retourne '' pour une chaine vide", () => {
+    expect(inverserChaine("")).toBe("")
+  })
 })
 
 // Cas à couvrir : palindrome, non-palindrome, un seul caractère.
 describe("estPalindrome", () => {
-  it.todo("à compléter")
+  it("retourne true si c'est un palindrome", () => {
+    expect(estPalindrome("kayak")).toBe(true)
+  })
+  it("retourne false si ce n'est pas un palindrome", () => {
+    expect(estPalindrome("bonjour")).toBe(false)
+  })
+  it("retourne true pour un seul caractère", () => {
+    expect(estPalindrome("a")).toBe(true)
+  })
 })
 
 // Cas à couvrir : chaîne avec voyelles, chaîne sans voyelle.
 describe("compterVoyelles", () => {
-  it.todo("à compléter")
+  it("retourne 3 pour la chaine 'bonjour'", () => {
+    expect(compterVoyelles("bonjour")).toBe(3)
+  })
+  it("retourne 0 pour la chaine 'grr'", () => {
+    expect(compterVoyelles("grr")).toBe(0)
+  })
 })
 
 // [FACULTATIF] Cas à couvrir : chaîne mixte (boNJOUR → Bonjour), chaîne déjà correcte.
